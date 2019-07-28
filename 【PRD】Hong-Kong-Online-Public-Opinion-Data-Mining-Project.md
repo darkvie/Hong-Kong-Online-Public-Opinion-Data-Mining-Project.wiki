@@ -25,7 +25,7 @@
   * 標題：超過25個字縮略
   * 內容：超過300個字縮略
   * 點擊“查看詳情”跳轉
-![](今日熱點.png)
+![](https://github.com/darkvie/Hong-Kong-Online-Public-Opinion-Data-Mining-Project/blob/5bd4db62ccfbfe5753d0a4dfb97ca34780243415/%E4%BB%8A%E6%97%A5%E7%86%B1%E9%BB%9E.png?raw=true)
 ### 3、民意趨勢
 * 
 ### n、報錯
